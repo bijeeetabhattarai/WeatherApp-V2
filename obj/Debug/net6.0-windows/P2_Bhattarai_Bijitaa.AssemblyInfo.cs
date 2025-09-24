@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("P2_Bhattarai_Bijitaa")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+427b1b7d5653612469aa7a90d7364414cf9f7b64")]
 [assembly: System.Reflection.AssemblyProductAttribute("P2_Bhattarai_Bijitaa")]
 [assembly: System.Reflection.AssemblyTitleAttribute("P2_Bhattarai_Bijitaa")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
